@@ -1,0 +1,14 @@
+node_modules
+.next
+.turbo
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.git
+.github
+dist
+build
+.DS_Store
+Thumbs.db
