@@ -15,8 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Capstone Full-Stack Platform",
-  description: "Next.js 16 frontend with shadcn/ui, Python FastAPI backend, and Turborepo monorepo architecture",
+  title: "যাত্রীসুহৃদ · Jatrisuhrit | Bangladesh AI Traffic & Navigation",
+  description:
+    "Waze-inspired community navigation, 15-minute ML congestion prediction, adaptive signal control, and emergency green corridors for Bangladesh.",
 };
 
 export default function RootLayout({
